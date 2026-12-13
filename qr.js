@@ -63,11 +63,11 @@ function matrix(url) {
 }
 function drawCode(){
   const canvas=document.querySelector("canvas"),ctx=canvas.getContext("2d");
-  const url=new URL("wgl-001.html",location.href);
+  const url=new URL("wgl-73p615284b.html",location.href);
   const note=document.querySelector("#note"), download=document.querySelector("#download");
   if(url.protocol!=="https:" || ["localhost","127.0.0.1","[::1]"].includes(url.hostname) || url.href.length>106){
     const img=new Image();
-    img.alt="Text QR code for WGL-001";
+    img.alt="Text QR code for WGL-73P615284B";
     img.style.width="min(90%,340px)";
     img.src=download.href="qr-text.png";
     canvas.replaceWith(img);

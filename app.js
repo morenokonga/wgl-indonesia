@@ -35,7 +35,8 @@ document.querySelectorAll("dialog").forEach(panel => {
 
 const result = $("#result");
 const reportPages = new Map([
-  ["WGL-001", "wgl-001.html"],
+  ["WGL-73P615284B", "wgl-73p615284b.html"],
+  ["WGL-001", "wgl-73p615284b.html"],
   ["WGL-49Y824938A", "wgl-49y824938a.html"]
 ]);
 const numberInput = $("#number");
