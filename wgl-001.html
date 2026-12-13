@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Report Verification · WGL-001</title>
+<link rel="icon" href="assets/wgl.png">
+<link rel="stylesheet" href="verification.css">
+</head>
+<body>
+<main><div class="paper">
+<header>
+<a href="index.html"><img src="assets/wgl.png" alt="WGL"><span>World Gemological Laboratory</span></a>
+<h1>Report Verification</h1>
+<p>Sample report</p>
+</header>
+<div id="result"></div>
+</div></main>
+<script src="report.js"></script>
+<script>
+const result = document.getElementById("result");
+renderReport(result);
+const label = document.createElement("dt");
+const value = document.createElement("dd");
+label.textContent = "Report Number";
+value.textContent = report.number;
+result.querySelector("dl").prepend(label, value);
+</script>
+</body>
+</html>
+

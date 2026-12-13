@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab | WGL Indonesia</title>
+<link rel="icon" href="assets/wgl.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="report.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body id="home">
+<header><a class="mast" href="index.html"><span class="mark"><img src="assets/wgl.png" alt=""></span><span>World Gemological Laboratory<b>Indonesia</b></span></a><nav aria-label="Main menu">
+<a href="index.html" >Home</a>
+<button data-panel="about">About</button>
+<div class="reports"><button id="toggle" aria-expanded="false" aria-controls="menu">Reports <i></i></button>
+<div id="menu" hidden><button data-panel="verify">Verification Report</button><button data-panel="clarity">Clarity Grade</button></div></div>
+<a href="lab.html" aria-current="page">Lab</a>
+</nav></header>
+<main><section id="lab">
+<div class="hours">
+<p class="label">Come on in</p>
+<h1>We're Open</h1>
+<table aria-label="Opening hours in Jakarta time"><tbody><tr><th>Sunday</th><td>Closed</td></tr>
+<tr><th>Monday</th><td>08:00 AM to 6:00 PM</td></tr>
+<tr><th>Tuesday</th><td>08:00 AM to 6:00 PM</td></tr>
+<tr><th>Wednesday</th><td>08:00 AM to 6:00 PM</td></tr>
+<tr><th>Thursday</th><td>08:00 AM to 6:00 PM</td></tr>
+<tr><th>Friday</th><td>08:00 AM to 6:00 PM</td></tr>
+<tr><th>Saturday</th><td>08:00 AM to 6:00 PM</td></tr></tbody></table>
+<address><strong>Jakarta Gems Center Lt Dasar blok CKS 097-098</strong><br>Rawa Bening, Jatinegara<br>Jakarta Timur - Indonesia</address>
+<a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Jakarta+Gems+Center+Rawa+Bening+Jatinegara+Jakarta+Timur">Open in Google Maps ↗</a>
+</div>
+<details><summary>View map</summary><iframe title="Jakarta Gems Center on Google Maps" loading="lazy" src="https://maps.google.com/maps?q=Jakarta%20Gems%20Center%20Rawa%20Bening%20Jatinegara%20Jakarta%20Timur&amp;z=17&amp;output=embed"></iframe></details>
+</section>
+</main>
+<footer><div class="wide"><a class="brand" href="index.html"><span><img src="assets/wgl.png" alt=""></span>WGL Indonesia</a> <small>© 2026 World Gemological Laboratory Indonesia</small></div></footer>
+<dialog id="about" aria-labelledby="about-title">
+<article>
+<p class="label">WGL Indonesia</p>
+<h2 id="about-title">About Our Lab</h2>
+<p><strong>World Gemological Laboratory (WGL)</strong> is an independent gemological laboratory, founded on August 19, 2022, by Maulana Yusuf, an experienced gemstone trader with extensive expertise in the gem industry. Recognizing the market’s need for accurate, modern, and trusted certification services, he established WGL as a laboratory that upholds integrity, scientific precision, and professional service standards.</p>
+<p>By combining field experience with deep knowledge of gemstone characteristics, WGL provides certification solutions that meet both national and international standards.</p>
+<h3>Our Mission</h3>
+<p>WGL’s mission is to deliver gemological services that are accurate, transparent, and reliable, helping gemstone owners and businesses enhance the credibility of their collections and products. Every analysis is conducted with a commitment to clarity, precision, and objectivity.</p>
+<h3>Our Standards &amp; Commitment</h3>
+<p>To ensure the highest quality service, WGL applies strict standards in every process.</p>
+<h4>1. Premium &amp; Secure Gem Reports</h4>
+<p>Our certification reports are printed on premium materials with multi-layer security features, designed to be exclusive, clear, and easy to understand.</p>
+<h4>2. International-Standard Testing Technology</h4>
+<p>WGL uses internationally recognized testing equipment and methodologies to ensure every analysis is conducted scientifically, objectively, and accurately.</p>
+<h4>3. Up-to-Date Gemological Database</h4>
+<p>Our systems and databases are constantly updated to support accurate gemstone identification in line with global industry developments.</p>
+<h4>4. Professional Hospitality &amp; Customer Care</h4>
+<p>We provide a safe and comfortable lounge, along with friendly and professional service, to ensure an optimal customer experience.</p>
+<h3>Our Team</h3>
+<p>The WGL team consists of certified professionals, including</p>
+<ul><li>On-campus graduate gemologists from <strong>AIGS (Asian Institute of Gemological Sciences)</strong></li>
+<li>Examiners from <strong>IGP (Institute Gemology Paramita)</strong></li>
+<li>Examiners from <strong>IGS (International Gem Society)</strong></li></ul>
+<p>With strong academic backgrounds and practical experience in gemstone analysis, our experts ensure every stone is tested with precision, objectivity, and international gemology standards. We believe that the combination of scientific competence and field experience results in high-quality gemological services.</p>
+<h3>Our Vision</h3>
+<p>WGL is committed to becoming one of the most trusted, respected, and recognized gemological laboratories in Indonesia. We aim to ensure that every gemstone certified by WGL carries value, clarity, and trust for owners, buyers, and industry professionals alike.</p>
+
+</article></dialog>
+<dialog id="verify" aria-labelledby="verify-title">
+<h2 id="verify-title">Verification Report</h2>
+<p>Demo only. Use <strong>WGL-001</strong> to view the sample report.</p>
+<form><label for="number">Report number</label><input id="number" required maxlength="60" autocomplete="off" placeholder="WGL-001"><button>Check report</button></form>
+<div id="result" role="status"></div>
+</dialog>
+<dialog id="clarity"><h2>Clarity Grade</h2><p>Diamond clarity describes internal inclusions and surface blemishes. The grades below run from flawless to included.</p>
+<dl><dt>FL / IF</dt><dd>Flawless / Internally Flawless</dd><dt>VVS1 / VVS2</dt><dd>Very Very Slightly Included</dd><dt>VS1 / VS2</dt><dd>Very Slightly Included</dd><dt>SI1 / SI2</dt><dd>Slightly Included</dd><dt>I1 / I2 / I3</dt><dd>Included</dd></dl></dialog>
+
+</body></html>
