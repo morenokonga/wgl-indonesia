@@ -52,3 +52,11 @@ $("#verify form").onsubmit = event => {
 };
 numberInput.oninput = () => result.replaceChildren();
 if (location.hash === "#lab" && !$("#lab")) location.replace("lab.html");
+
+const requestedPanel = new URLSearchParams(location.search).get('panel');
+if (['about','verify','clarity'].includes(requestedPanel)) {
+  const dialog = document.getElementById(requestedPanel);
+  dialog.showModal();
+  if (requestedPanel === 'verify') numberInput.focus();
+  history.replaceState(null, '', location.pathname);
+}

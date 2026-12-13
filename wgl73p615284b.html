@@ -8,11 +8,28 @@
 <link rel="icon" href="wgl.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400&amp;family=Raleway:wght@800&amp;display=swap">
-<link rel="stylesheet" href="verification.css?v=5">
+<link rel="stylesheet" href="verification.css?v=6">
 </head>
 <body>
 <header>
-<a href="index.html"><svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="-52 -52 104 104" role="img" aria-label="WGL">
+<a class="brand" href="index.html">WGL INDONESIA</a>
+<nav aria-label="Main menu">
+<details id="navigation">
+<summary aria-label="Menu"><span></span></summary>
+<div class="links">
+<a href="index.html">Home</a>
+<a href="index.html?panel=about">About</a>
+<details id="reports">
+<summary>Reports</summary>
+<a href="index.html?panel=verify">Verification Report</a>
+<a href="index.html?panel=clarity">Clarity Grade</a>
+</details>
+</div>
+</details>
+</nav>
+</header>
+<main><div class="paper">
+<a class="lab-logo" href="index.html"><svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="-52 -52 104 104" role="img" aria-label="WGL">
 <g fill="none" stroke="#9e6918" stroke-width="1.55" stroke-linejoin="round">
 <circle r="50"/>
 <path transform="rotate(0)" d="M-41.57 -27.78H41.57M0 -50V-39.29"/>
@@ -26,10 +43,8 @@
 </g>
 <text text-anchor="middle" y="8.5" font-family="Arial, sans-serif" font-weight="900" font-size="24" letter-spacing="-1.4" fill="#191512" stroke="#191512" stroke-width="0.9">WGL</text>
 </svg><span>World Gemological Laboratory</span></a>
-</header>
-<main><div class="paper">
 <h1>Report Verification</h1>
-<p class="status">Demo</p>
+
 <div id="result"></div>
 </div></main>
 <footer>© 2022 World Gemological Laboratory Indonesia</footer>
@@ -42,6 +57,22 @@ const value = document.createElement("dd");
 label.textContent = "Report Number";
 value.textContent = report.number;
 result.querySelector("dl").prepend(label, value);
+result.querySelector("dl").insertAdjacentHTML("beforeend", "<dt>Status</dt><dd>Unverified</dd>");
+</script>
+<script>
+const navigation = document.getElementById('navigation');
+const reports = document.getElementById('reports');
+navigation.addEventListener('toggle', () => { if (!navigation.open) reports.open=false; });
+for(const type of ['click','focusin']) document.addEventListener(type, event => {
+  if (!navigation.contains(event.target)) navigation.open=false;
+});
+document.addEventListener('keydown', event => {
+  if (event.key==='Escape' && navigation.open) {
+    const active=reports.open ? reports : navigation;
+    active.open=false;
+    active.querySelector('summary').focus();
+  }
+});
 </script>
 </body>
 </html>
