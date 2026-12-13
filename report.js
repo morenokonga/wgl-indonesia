@@ -1,6 +1,6 @@
 const report = {
   number: "WGL-001",
-  photo: "assets/wgl-001.png",
+  photo: "wgl-001.png",
   fields: [
     ["Date", "17 September 2026"],
     ["Color", "Pink"],

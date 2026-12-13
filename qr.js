@@ -69,7 +69,7 @@ function drawCode(){
     const img=new Image();
     img.alt="Text QR code for WGL-001";
     img.style.width="min(90%,340px)";
-    img.src=download.href="assets/qr-text.png";
+    img.src=download.href="qr-text.png";
     canvas.replaceWith(img);
     note.textContent="Offline QR · Scan for text only. Open this page on your public HTTPS site to generate a link to the photo report.";
     return;
