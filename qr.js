@@ -63,7 +63,7 @@ function matrix(url) {
 }
 function drawCode(){
   const canvas=document.querySelector("canvas"),ctx=canvas.getContext("2d");
-  const url=new URL("wgl-73p615284b.html",location.href);
+  const url=new URL("wgl73p615284b.html",location.href);
   const note=document.querySelector("#note"), download=document.querySelector("#download");
   if(url.protocol!=="https:" || ["localhost","127.0.0.1","[::1]"].includes(url.hostname) || url.href.length>106){
     const img=new Image();

@@ -1,0 +1,30 @@
+{
+  "redirects": [
+    {
+      "source": "/wgl-73p615284b.html",
+      "destination": "https://wglindonesia.vercel.app/wgl73p615284b.html",
+      "permanent": true
+    },
+    {
+      "source": "/wgl-49y824938a.html",
+      "destination": "https://wglindonesia.vercel.app/wgl49y824938a.html",
+      "permanent": true
+    },
+    {
+      "source": "/wgl-001.html",
+      "destination": "https://wglindonesia.vercel.app/wgl73p615284b.html",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "wgl-indonesia.vercel.app"
+        }
+      ],
+      "destination": "https://wglindonesia.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}

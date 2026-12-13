@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Report Verification · WGL-73P615284B</title>
+<link rel="icon" href="wgl.png">
+<link rel="stylesheet" href="verification.css?v=3">
+<style>
+dt{overflow-wrap:normal}dl{font-family:"Times New Roman",serif;font-variant-numeric:lining-nums}
+dd:first-of-type{white-space:nowrap}
+@media(max-width:420px){dl{width:90%;font-size:clamp(12px,3.9vw,16px);grid-template-columns:42% 58%}}
+</style>
+</head>
+<body>
+<main><div class="paper">
+<header>
+<a href="index.html"><svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="-52 -52 104 104" role="img" aria-label="WGL">
+<g fill="none" stroke="#9e6918" stroke-width="1.55" stroke-linejoin="round">
+<circle r="50"/>
+<path transform="rotate(0)" d="M-41.57 -27.78H41.57M0 -50V-39.29"/>
+<path transform="rotate(45)" d="M-41.57 -27.78H41.57M0 -50V-39.29"/>
+<path transform="rotate(90)" d="M-41.57 -27.78H41.57M0 -50V-39.29"/>
+<path transform="rotate(135)" d="M-41.57 -27.78H41.57M0 -50V-39.29"/>
+<path transform="rotate(180)" d="M-41.57 -27.78H41.57M0 -50V-39.29"/>
+<path transform="rotate(225)" d="M-41.57 -27.78H41.57M0 -50V-39.29"/>
+<path transform="rotate(270)" d="M-41.57 -27.78H41.57M0 -50V-39.29"/>
+<path transform="rotate(315)" d="M-41.57 -27.78H41.57M0 -50V-39.29"/>
+</g>
+<text text-anchor="middle" y="8.5" font-family="Arial, sans-serif" font-weight="900" font-size="24" letter-spacing="-1.4" fill="#191512" stroke="#191512" stroke-width="0.9">WGL</text>
+</svg><span>World Gemological Laboratory</span></a>
+<h1>Report Verification</h1>
+<p>Sample report</p>
+</header>
+<div id="result"></div>
+</div></main>
+<script src="report.js"></script>
+<script>
+const result = document.getElementById("result");
+renderReport(result);
+const label = document.createElement("dt");
+const value = document.createElement("dd");
+label.textContent = "Report Number";
+value.textContent = report.number;
+result.querySelector("dl").prepend(label, value);
+</script>
+</body>
+</html>
+
+
