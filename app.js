@@ -35,6 +35,9 @@ document.querySelectorAll("dialog").forEach(panel => {
 
 const result = $("#result");
 const reportPages = new Map([
+  ["WGL-81S467295E", "draft-81s467295e.html"],
+  ["WGL-58T392641D", "draft-58t392641d.html"],
+  ["WGL-26G581734C", "draft-26g581734c.html"],
   ["WGL-73P615284B", "wgl73p615284b.html"],
   ["WGL-001", "wgl73p615284b.html"],
   ["WGL-49Y824938A", "wgl49y824938a.html"]
