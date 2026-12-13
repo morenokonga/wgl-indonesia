@@ -26,7 +26,7 @@ summary::-webkit-details-marker{display:none}
 .lab-logo span{font:600 max(8px,1.65cqw)/1.3 Arial,sans-serif;background:#af7d2e;color:white;border-radius:4px;padding:.25cqw .8cqw}
 footer{font-size:clamp(11px,2.9vw,14px);padding:24px 10px;line-height:1.5}
 main{width:min(100%,510px);margin:auto;container-type:inline-size;padding:0;display:flow-root}
-.paper{margin:4.5cqw;background:#fff;outline:.86cqw solid #ebb673;outline-offset:.95cqw;padding:4cqw 0 11cqw}
+.paper{margin:4.5cqw;background:#fff;outline:.86cqw solid #ebb673;outline-offset:.95cqw;padding:4cqw 0 0}
 h1{font:800 3.95cqw/1.2 Raleway,Arial,sans-serif;text-transform:uppercase;text-align:center;margin:0}
 #result{padding-top:11cqw}
 #result>img,.quartz{display:block;height:24.27cqw;margin:0 auto 7.6cqw;position:relative;left:-2.3cqw}
@@ -40,3 +40,7 @@ dt:first-of-type{padding-right:6cqw}
 dd:first-of-type{white-space:nowrap}
 @media(max-width:360px){dl{width:71cqw;margin-left:8cqw;font-size:4cqw}}
 @media print{body{print-color-adjust:exact}main{box-shadow:none;print-color-adjust:exact}}
+
+.report-note{margin:5cqw auto 0;width:76%;text-align:center;color:#584a36;font:normal max(12px,3cqw)/1.45 Arial,sans-serif}
+
+.report-status{margin:0;padding:4cqw 4cqw 3cqw;text-align:right;color:#555;font:600 12px/1.5 Arial,sans-serif}
