@@ -4,7 +4,7 @@ main{width:min(88%,510px);background:#d19a51;border-radius:clamp(30px,10vw,58px)
 header,#result{background:white;text-align:center}
 header{padding:10px 0 0;font-family:Arial,sans-serif}
 header a{display:inline-flex;flex-direction:column;align-items:center;text-decoration:none}
-header img{width:clamp(64px,17vw,88px);filter:grayscale(1) invert(1) sepia(1) saturate(3) brightness(1.45) contrast(1.15);transform:translateX(-6%)}
+header svg{display:block;width:clamp(48px,13vw,68px);height:auto;margin:6px auto;background:transparent}
 header span{padding:2px 5px;color:#865918;font-size:clamp(10px,2.5vw,12px);font-weight:600}
 h1{margin:6px 0 0;font-size:clamp(15px,4.1vw,22px);text-transform:uppercase}
 header p{margin:0;padding:6px 0;font-size:10px;text-transform:uppercase;letter-spacing:1.6px;color:#815d28}
@@ -15,3 +15,4 @@ dt{padding-right:8px!important}dt,dd{margin:0;padding:clamp(7px,1.9vw,11px) 4px;
 @media print{body{background:white;padding:0}main{box-shadow:none;print-color-adjust:exact}}
 
 #result img{display:block;margin:0 auto clamp(24px,7vw,40px);width:clamp(88px,24vw,126px);height:auto}
+
