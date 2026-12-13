@@ -1,6 +1,22 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "wgl-indonesia.vercel.app"
+        }
+      ],
+      "destination": "https://wglindonesia.vercel.app/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "https://wglindonesia.vercel.app/",
+      "permanent": true
+    },
+    {
       "source": "/wgl-73p615284b.html",
       "destination": "https://wglindonesia.vercel.app/wgl73p615284b.html",
       "permanent": true
