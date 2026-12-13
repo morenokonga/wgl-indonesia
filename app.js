@@ -42,19 +42,7 @@ $("#verify form").onsubmit = event => {
     result.textContent = "No matching demo record. Try WGL-001.";
     return;
   }
-  renderReport(result);
-  const link = document.createElement("a");
-  link.href = "qr.html";
-  link.textContent = "QR code";
-  photoLink(result,link);
-  result.scrollIntoView({block:"nearest"});
+  location.assign("wgl-001.html");
 };
 numberInput.oninput = () => result.replaceChildren();
 if (location.hash === "#lab" && !$("#lab")) location.replace("lab.html");
-
-function photoLink(container, link) {
-  const group = document.createElement("div");
-  group.className="photo-links";
-  container.prepend(group);
-  group.append(container.querySelector("img"),link);
-}
