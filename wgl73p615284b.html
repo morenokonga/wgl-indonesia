@@ -44,11 +44,13 @@
 <text text-anchor="middle" y="8.5" font-family="Arial, sans-serif" font-weight="900" font-size="24" letter-spacing="-1.4" fill="#191512" stroke="#191512" stroke-width="0.9">WGL</text>
 </svg><span>World Gemological Laboratory</span></a>
 <h1>Report Verification</h1>
+<p style="text-align:center;color:#795524;font:600 14px Arial,sans-serif;margin:10px 0 0">Unverified</p>
 
 <div id="result"></div>
+
 </div></main>
 <footer>© 2022 World Gemological Laboratory Indonesia</footer>
-<script src="report.js?v=5"></script>
+<script src="report.js?v=8"></script>
 <script>
 const result = document.getElementById("result");
 renderReport(result);
@@ -57,7 +59,6 @@ const value = document.createElement("dd");
 label.textContent = "Report Number";
 value.textContent = report.number;
 result.querySelector("dl").prepend(label, value);
-result.querySelector("dl").insertAdjacentHTML("beforeend", "<dt>Status</dt><dd>Unverified</dd>");
 </script>
 <script>
 const navigation = document.getElementById('navigation');
