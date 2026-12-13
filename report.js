@@ -3,6 +3,7 @@ const report = {
   photo: "wgl-001.png",
   fields: [
     ["Date", "17 September 2026"],
+    ["Identification", "NATURAL PINK TOURMALINE"],
     ["Color", "Pink"],
     ["Weight", "6.35 ct"],
     ["Dimensions", "9.96 x 7.90 x 5.57 (mm)"],
@@ -15,7 +16,7 @@ const report = {
 function renderReport(result) {
   const photo = new Image(148,148);
   photo.src = report.photo;
-  photo.alt = "Pink oval gemstone, " + report.number;
+  photo.alt = "Natural pink tourmaline, " + report.number;
   const details = document.createElement("dl");
   for (const [label, value] of report.fields) {
     const term = document.createElement("dt");
