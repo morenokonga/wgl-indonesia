@@ -34,15 +34,20 @@ document.querySelectorAll("dialog").forEach(panel => {
 
 
 const result = $("#result");
+const reportPages = new Map([
+  ["WGL-001", "wgl-001.html"],
+  ["WGL-49Y824938A", "wgl-49y824938a.html"]
+]);
 const numberInput = $("#number");
 $("#verify form").onsubmit = event => {
   event.preventDefault();
   result.replaceChildren();
-  if (numberInput.value.trim().toUpperCase() !== report.number) {
-    result.textContent = "No matching demo record. Try WGL-001.";
+  const page = reportPages.get(numberInput.value.trim().toUpperCase());
+  if (!page) {
+    result.textContent = "Report not found. Please check the report number.";
     return;
   }
-  location.assign("wgl-001.html");
+  location.assign(page);
 };
 numberInput.oninput = () => result.replaceChildren();
 if (location.hash === "#lab" && !$("#lab")) location.replace("lab.html");
