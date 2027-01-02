@@ -40,7 +40,9 @@ const reportPages = new Map([
   ["WGL-26G581734C", "draft-26g581734c.html"],
   ["WGL-73P615284B", "wgl73p615284b.html"],
   ["WGL-001", "wgl73p615284b.html"],
-  ["WGL-49Y824938A", "wgl49y824938a.html"]
+  ["WGL-49Y824938A", "wgl49y824938a.html"],
+  ["WGL-26P583714C", "wgl26p583714c.html"],
+  ["WGL-26S704829B", "wgl26s704829b.html"]
 ]);
 const numberInput = $("#number");
 $("#verify form").onsubmit = event => {
